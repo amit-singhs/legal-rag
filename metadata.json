@@ -1,0 +1,772 @@
+{
+  "The Arbitration and Conciliation Act, 1996.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/c368a901-3738-47f6-acb8-9885147945ec/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/c368a901-3738-47f6-acb8-9885147945ec/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "6fb32e5ffe2581740345d948c1e362bfbb5018ca7958932cde8ca92436485b6c",
+    "heading_overrides": {
+      "35:19": "60"
+    }
+  },
+  "The Bharatiya Nagarik Suraksha Sanhita, 2023.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "572c79880b9f8effc8fa6e39b864101835a0fb5d85b194b90a99d170121a0562"
+  },
+  "The Bharatiya Nyaya Sanhita, 2023.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "d4449e9995b21fd52627811d08f9d21feda6a3678b7e5355b651242d152167f5"
+  },
+  "The Bharatiya Sakshya Adhiniyam, 2023.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/fa0f7526-d871-41f2-a644-2a42952211f5/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/fa0f7526-d871-41f2-a644-2a42952211f5/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "554b2b4ae3d9f09bf31e6e1ba2b2cb8a4e7f4f5ffd6f3156736752cbbce116d5"
+  },
+  "The Code of Civil Procedure, 1908.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/fc9dad3f-97a9-4216-843b-934665693468/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/fc9dad3f-97a9-4216-843b-934665693468/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "393b8848fdfc476a21cc3abf4f0d3f510557e2dff6fc6914b1f379bea1730614"
+  },
+  "The Companies Act, 2013.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/df47fd71-4078-42b6-8836-c058e60fee27/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/df47fd71-4078-42b6-8836-c058e60fee27/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "0b915c8ea8927674b988584a9c8572fcaa526ad6d89a02b4234797087946b4d6",
+    "heading_overrides": {
+      "119:40": "178",
+      "213:29": "378ZA"
+    }
+  },
+  "The Competition Act, 2002.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/89e4f983-09f2-4a1e-9ecc-72096d1501cb/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/89e4f983-09f2-4a1e-9ecc-72096d1501cb/content",
+      "https://indiacode.gov.in/server/api/core/bitstreams/8a8b564a-d85c-4143-8588-94e607ea79e0/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "34fd8fbb31622200943f374538bd54bb7307de18ffb0b73d6fc5dfd9ca5dc14f"
+  },
+  "The Consumer Protection Act, 2019.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/d546dfb5-3044-4661-981d-3e1771c290b9/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/d546dfb5-3044-4661-981d-3e1771c290b9/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "4bbed366bc2206bb1c3b1817c5ccdd652d1e66d9476c6779cf5239e71e3ba2a7"
+  },
+  "The General Clauses Act, 1897.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aa44ec9f-8753-466b-9889-a53a4868733a/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/aa44ec9f-8753-466b-9889-a53a4868733a/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "d7d0ecef3be849698690ffae1679a3ec8bc31ec4ad138a8be9c3256e14e2befb"
+  },
+  "The Indian Contract Act, 1872.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/e7571d39-11a7-4a2c-86e3-c515ae43e617/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/e7571d39-11a7-4a2c-86e3-c515ae43e617/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "85a7a066098255c93001d678aeaf483f91d3080918363c03b78d40c3eeb8b386"
+  },
+  "The Indian Partnership Act, 1932.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/76667c36-1a13-44b2-8fd3-c0166fb30105/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/76667c36-1a13-44b2-8fd3-c0166fb30105/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "fc1b120b20205e9a9dc98abffaf77d8b934442c5deb56604bc360b3fd72f95f1"
+  },
+  "The Insolvency and Bankruptcy Code, 2016.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/bf689ae0-08e3-47e2-92f2-1711a774254e/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/bf689ae0-08e3-47e2-92f2-1711a774254e/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "9ffe00d4207b9c0e008b58d7bd36e9fe6f5a45e20774280749d353fe364b480a",
+    "heading_overrides": {
+      "81:29": "64A",
+      "58:17": "42",
+      "86:33": "76"
+    }
+  },
+  "The Limitation Act, 1963.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/3900a3de-8131-435a-9af0-ebad58242273/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/3900a3de-8131-435a-9af0-ebad58242273/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "f04b51220f8f7ec97a1d7e8c73f14f37a91e8b300361db4b006b7d8226e31ed6"
+  },
+  "The Limited Liability Partnership Act, 2008.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4c276fd9-58d3-4f10-9ba1-760d41f74b43/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/4c276fd9-58d3-4f10-9ba1-760d41f74b43/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "c3b9777fb87af1ccc97a1c3f367e1a4c86ed7e43f7210d1a69fc748fb589f8c3"
+  },
+  "The Negotiable Instruments Act, 1881.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/82bf1927-5e52-4aab-a876-50552c5952cd/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/82bf1927-5e52-4aab-a876-50552c5952cd/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "ed3e9db7f37052a1bc1cd665500910c5e123de888bce0375585e9a766bf38501"
+  },
+  "The Recovery Of Debts And Bankruptcy Act, 1993.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/786c5bf0-a2d5-40a8-868e-e1f02034a9e4/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/786c5bf0-a2d5-40a8-868e-e1f02034a9e4/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "7bcf08f38c7046b046dfeb0efdcf36ab6ecb95f128f130554832828529dd8df2",
+    "heading_overrides": {
+      "18:39": "27"
+    }
+  },
+  "The Sale of Goods Act, 1930.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8d3daeca-d1b6-4692-aed1-758ded8ae027/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/8d3daeca-d1b6-4692-aed1-758ded8ae027/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "a5d06a90b62b7d947ed3b0a328b0680ce8eed320ddc53f8a55e792a33113c5a1"
+  },
+  "The Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/c47e2816-9b79-4344-bef4-4464e6e0c54e/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/c47e2816-9b79-4344-bef4-4464e6e0c54e/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "4a9f9154434d0b8e348ad0bf6db185fb77f0e8f8b4969961e430d3d2aec2ef6d"
+  },
+  "The Specific Relief Act, 1963.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/d47b330c-8fdb-4a6b-9fcf-72201b62e1ba/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/d47b330c-8fdb-4a6b-9fcf-72201b62e1ba/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "6785305b261cbbde103f8e68b6ace98dabc7a180b1eb621c94fa20186420939a"
+  },
+  "aadhaar_targeted_delivery_of_financial_and_other_subsidies_benefits_and_services_act_2016__a2016_18__bf87ae3704.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/b0c7c48e-e7c4-41b6-909a-f1b03048bcc5/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/b0c7c48e-e7c4-41b6-909a-f1b03048bcc5/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "97246fe4b771cc46eff845ac428b0ed0a5155b9955b4d3275879283470cd88b4"
+  },
+  "administrative_tribunals_act_1985__a1985_13__c89366be84.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/85e054e4-d251-4d66-8e05-298b4f0ee5cb/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/85e054e4-d251-4d66-8e05-298b4f0ee5cb/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "d3bd5ab743cff9683113263eb6f47904ab03fca866fd362a6970148885eae3b0",
+    "heading_overrides": {
+      "7:12": "6"
+    }
+  },
+  "advocates_act_1961__a1961_25__ad65dc0dbb.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/b4e63037-b1a2-4157-9804-1b4ce6a4a219/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/b4e63037-b1a2-4157-9804-1b4ce6a4a219/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "fb6416176746a1509ae6b60fbef5a9067e63b085f43c60057ecdd5f462559b42"
+  },
+  "air_prevention_and_control_of_pollution_act_1981__a1981_14__ae1d9cc8a1.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/638bc1ac-fd49-4436-8143-dc51ea15deea/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/638bc1ac-fd49-4436-8143-dc51ea15deea/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "17f8abeab5d1451f54469393ac54157be77d5f2bc14c86a19ace8be9bd5943b4"
+  },
+  "arms_act_1959__a1959_54__00f5e38033.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/6330f0c6-34aa-48fe-a110-43253c8c784c/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/6330f0c6-34aa-48fe-a110-43253c8c784c/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "93bf306afce4d51b0bf794c10efd0554e2c7b7604ab46a75e9ca4bb328e59c47"
+  },
+  "black_money_undisclosed_foreign_income_and_assets_and_imposition_of_tax_act_2015.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8422911b-579d-4898-baf6-9b607cfb7fa3/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/8422911b-579d-4898-baf6-9b607cfb7fa3/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "099599ad8a86a54bff10a7a1f37a2e054f01364694c3a72e97683793d8974674"
+  },
+  "central_goods_and_services_tax_act_2017__a2017_12__743146c2d1.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/a348c7f5-37ea-4e15-8d06-93ca42daf206/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/a348c7f5-37ea-4e15-8d06-93ca42daf206/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "219dd2b8243663e34d7de211ad6b3d4f9f619e9545c96c413b2f44eb09a5c69c",
+    "heading_overrides": {
+      "119:18": "158A"
+    }
+  },
+  "contempt_of_courts_act_1971__a1971_70__c884ff61df.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/e55c1687-83f4-406b-82a4-265ea2bf451f/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/e55c1687-83f4-406b-82a4-265ea2bf451f/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "0499480f60ac6caa2a4a0c9eb10d105f4367808fd6868978b35fb1a71146d52e"
+  },
+  "copyright_act_1957__a1957_14__6f6abec57c.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/696240f0-b1ef-42f3-972d-9d03b1a6066f/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/696240f0-b1ef-42f3-972d-9d03b1a6066f/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "fc1e8ab7dee763fcda531eedc44de835c8e2bc4b9aaaf8cf29730e45b4289523"
+  },
+  "customs_act_1962__a1962_52__14add4f5b3.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/43993580-e794-493a-a0cc-2a278c5dcd70/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/43993580-e794-493a-a0cc-2a278c5dcd70/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "fbd9ff299a42e757bfa8794a7a70d1f04bbb97854435962eb1580e873211661c",
+    "heading_overrides": {
+      "93:15": "127H"
+    }
+  },
+  "designs_act_2000__a2000_16__560c8894b2.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/94cc7bf7-96c1-4dbe-b3b3-9b3287296573/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/94cc7bf7-96c1-4dbe-b3b3-9b3287296573/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "25d76416d93f1c4b510189f8857941a8228437f7494382b228fdbd74e9e87be5"
+  },
+  "digital_personal_data_protection_act_2023.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/52f9ecbb-b927-4ba6-ae6f-ca2fac50d4df/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/52f9ecbb-b927-4ba6-ae6f-ca2fac50d4df/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "dda561b9fd6420e1b99157b60f92bb0470a6154c6d559bbee3482ac255ac2c24"
+  },
+  "dowry_prohibition_act_1961__a1961_28__5af9b53cb1.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/9114da6a-2be2-42fc-a2c2-c1deff81aee4/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/9114da6a-2be2-42fc-a2c2-c1deff81aee4/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "d29bf14c8e7cffe5914086e1ce832b34467150caa2c66aee0fd107deba764dea"
+  },
+  "electricity_act_2003__a2003_36__a39e967e92.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/2c523cf6-302e-4e58-afcc-21de052cb403/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/2c523cf6-302e-4e58-afcc-21de052cb403/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "d4104c8e5e5eff70f7c89001f9d5ccdbc04f2dc7af8672890e4e14969554e9fa"
+  },
+  "environment_protection_act_1986__a1986_29__0f8ec28337.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/2eeec562-717d-4070-b70e-a91a4269c9ca/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/2eeec562-717d-4070-b70e-a91a4269c9ca/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "d9712743c39faeb1019c08af3b0b2856ca3c905c4bd6299ee4a928576fdc9169",
+    "contents_exclusions": [
+      "17"
+    ],
+    "contents_exclusion_evidence": {
+      "17": "Page 8 amendment footnote states sections 15 to 17 substituted, effective 1-4-2024; published body proceeds from 16 to 18."
+    }
+  },
+  "epidemic_diseases_act_1897__a1897_03__552d5c849e.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/83f26c0d-dda4-4952-a748-1a8bf2294db0/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/83f26c0d-dda4-4952-a748-1a8bf2294db0/content",
+      "https://indiacode.gov.in/server/api/core/bitstreams/86bc3ef1-640c-4e49-a34f-74c97b961ade/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "82a3050c3444c10604ce4086984b169bfa744ca746f1b8717e8b19df676f35c7"
+  },
+  "essential_commodities_act_1955__a1955_10__41b6482847.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/dd5ed497-5cbb-4990-8946-bbae7e3151ac/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/dd5ed497-5cbb-4990-8946-bbae7e3151ac/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "42f5cf5185294eefd77f6f84c5767a73cd2c4a12e1331ad22241cbe1161d30df"
+  },
+  "family_courts_act_1984__a1984_66__e7e0594af3.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/18faafa4-5edf-44b0-95f7-98a941212976/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/18faafa4-5edf-44b0-95f7-98a941212976/content",
+      "https://indiacode.gov.in/server/api/core/bitstreams/4ad55e6e-a3e4-464d-a375-3b77c735d0e5/content",
+      "https://indiacode.gov.in/server/api/core/bitstreams/c2d4ab5d-d9eb-4c04-b42e-7b39b9d2768c/content",
+      "https://indiacode.gov.in/server/api/core/bitstreams/d53f8e79-8580-4083-b455-6492a13643ee/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "dbcb1b75b82edfbcd9b2422d9ec5f5915080e13598c88ee2efea300445083814"
+  },
+  "food_safety_and_standards_act_2006.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/5c937910-29eb-4327-91e0-a94abffc99aa/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/5c937910-29eb-4327-91e0-a94abffc99aa/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "acf907ac41fcbc0ce53b7551a6948c4a70e4d29d47e97dd29298531f1f426211",
+    "ocr_language": "hin+eng",
+    "force_ocr": true,
+    "body_start_page": 5,
+    "exclude": true,
+    "exclude_reason": "Hindi edition deferred"
+  },
+  "foreign_exchange_management_act_1999.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8024e4a4-c5b7-4f53-9326-0f9591087b39/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/8024e4a4-c5b7-4f53-9326-0f9591087b39/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "1e4b9ea188c27c795a448a2e80a471ca0d18843f82ab0e6782a3d40a818aafa3"
+  },
+  "forest_conservation_act_1980__a1980_69__c75329a195.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/485d0162-8a33-4ce7-b89f-e6f33761ea56/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/485d0162-8a33-4ce7-b89f-e6f33761ea56/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "cf803a9c3b11a87b0cd0c10407a6638f2948e2623710780ee049ddbba7e811ff"
+  },
+  "fugitive_economic_offenders_act_2018__a2018_17__09458959d5.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/69fb5dc3-7e07-4fed-a902-6ad22f3de259/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/69fb5dc3-7e07-4fed-a902-6ad22f3de259/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "cbbfdda3ec9bff7c760a71e7e51ce29090234597c4e97076a689dac9298e395f",
+    "heading_overrides": {
+      "4:22": "4"
+    }
+  },
+  "guardians_and_wards_act_1890__a1890_8__12fc72c445.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/fb254c35-b277-48dd-a39c-fb66c2a9fb25/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/fb254c35-b277-48dd-a39c-fb66c2a9fb25/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "bdd4abc84270bd815b7d35d1f7630b12f6b2ea01de06ae188a41b4003d157c80"
+  },
+  "hindu_adoptions_and_maintenance_act_1956.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0c7a68e6-5dac-4d5e-8003-7c72f06d551f/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/0c7a68e6-5dac-4d5e-8003-7c72f06d551f/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "bf7ba137ce9f2415084a801096c76f50c67166b8bebcfa90a6429309b810797d",
+    "ocr_language": "hin+eng",
+    "force_ocr": true,
+    "body_start_page": 1,
+    "exclude": true,
+    "exclude_reason": "Hindi edition deferred"
+  },
+  "hindu_marriage_act_1955__a1955_25__e29488283a.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/526166d6-239d-4b6c-8999-c776179dea69/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/526166d6-239d-4b6c-8999-c776179dea69/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "f219e8e6c6e6cf4b2f73b3b7dcbfabcddc3ccd2cc11d98cdf6b2757cb74d9e9e"
+  },
+  "hindu_minority_and_guardianship_act_1956__a1956_32__9660dec2cb.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/5e2d8702-1403-4643-8bf0-331418d7a724/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/5e2d8702-1403-4643-8bf0-331418d7a724/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "4cc7fbcd78baf3b906393fbeb8129d6311b6f30ac664c5e6dfd64f916b3d2383"
+  },
+  "immoral_traffic_prevention_act_1956__a1956_104__a11f374908.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/5e289128-8a17-4870-b853-7a9ac2049a61/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/5e289128-8a17-4870-b853-7a9ac2049a61/content",
+      "https://indiacode.gov.in/server/api/core/bitstreams/6ccc0b3c-1823-45b8-8e16-6b8194d11e4d/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "6120dd7bc3e4d07e1de4a893fa640c7c67f937e77e1e4c357e322de6ae38a5fe"
+  },
+  "indian_easements_act_1882__a1882_05__9e893c0803.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/a4b116ba-62b0-4a50-a010-617417512559/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/a4b116ba-62b0-4a50-a010-617417512559/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "5b5d1e024607bffb9e5860d437a26d9a19f5708173e4a23916b8ccf42bc66a61"
+  },
+  "indian_stamp_act_1899__a1899_2__eb60854b06.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/dc504bf4-89fc-4298-8ce6-edc6da5731d0/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/dc504bf4-89fc-4298-8ce6-edc6da5731d0/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "e81b1037c7fbd89d8b5f7b62a9c3c973931e428da97e8a5e93c4931c82bad94e"
+  },
+  "indian_succession_act_1925.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/22fcebb0-a39e-4e28-8ce7-a0d6d3ea7fcc/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/22fcebb0-a39e-4e28-8ce7-a0d6d3ea7fcc/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "7555f529206e8a573aeb306a07de86970efa67eb46e3789b956690938298764a"
+  },
+  "information_technology_act_2000__a2000_21__a030bef9e1.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/770a7d02-48f2-4274-bab9-10d0f48ee264/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/770a7d02-48f2-4274-bab9-10d0f48ee264/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "003b3218fe399b293c73f6aef9ca52e5c1d080388c43fb0523572c1dc5f3d529"
+  },
+  "juvenile_justice_care_and_protection_of_children_act_2015.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/56f3f6a9-697f-4c35-836e-c6db0e575f32/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/56f3f6a9-697f-4c35-836e-c6db0e575f32/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "d21c39b496757d19d873207dfbed3729128ca34c0daff199cb808ea32b49a322"
+  },
+  "legal_metrology_act_2009.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/6660e561-336f-4f12-be1d-ddfdafd9d201/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/6660e561-336f-4f12-be1d-ddfdafd9d201/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "2922c9094b6138df44cd6e812237b1a8b3840a744dd0a03ca90fa9e4a17969f4"
+  },
+  "maintenance_and_welfare_of_parents_and_senior_citizens_act_2007__a2007_56__59c8aada6e.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/467eed4e-4e94-4fd8-9f5e-b6e81c9641a9/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/467eed4e-4e94-4fd8-9f5e-b6e81c9641a9/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "dc0417c33294052f5faf08510607c9d65d19ebb4c4379874680b5319f8a383d2"
+  },
+  "mental_healthcare_act_2017__a2017_10__6bb109ee35.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/f0f1ffe8-6343-48e3-aa52-fc46b113b775/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/f0f1ffe8-6343-48e3-aa52-fc46b113b775/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "41976c81abf3d1bd0a5896b637b4171534383a185e4bb300a7de34db2971d5c3"
+  },
+  "motor_vehicles_act_1988__a1988_59__22a0b9729b.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/1d30ea4a-1331-4791-89bf-b820172bf790/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/1d30ea4a-1331-4791-89bf-b820172bf790/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "09d232b162f6173ce47f18ed99be67576249ca8cdf1de0fedeebb103ef0773b2"
+  },
+  "muslim_women_protection_of_rights_on_divorce_act_1986__a1986_25__ae0cd508d4.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/b10e044b-7f9b-409f-86ca-8ab316aa86af/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/b10e044b-7f9b-409f-86ca-8ab316aa86af/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "f09aca85b20fa4141532c8093102631577f55705be5eeedec2aea4e036bb9b48"
+  },
+  "muslim_women_protection_of_rights_on_marriage_act_2019__a2019_20__384dcf12c9.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/1b8494e3-bb79-4a5d-a723-63a16d9e7149/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/1b8494e3-bb79-4a5d-a723-63a16d9e7149/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "47cc04f72de7ac74c22c83c9902858fd6d79340ceeb3ddac85b277e689c25aab"
+  },
+  "narcotic_drugs_and_psychotropic_substances_act_1985__a1985_61__a893fe0834.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "76ce71e4b6bde49c2fd9708f78e148aef6590b1a63500c57eed54b461df76c7b"
+  },
+  "national_food_security_act_2013__a2013_20__aaa4815767.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/d379bfad-853e-4c14-8aa6-ed473b4b205b/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/d379bfad-853e-4c14-8aa6-ed473b4b205b/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "d4a97c55bac49bd2888feec367ea3fbda8cf70d7557c64a8f5c95b2f577f1a0d"
+  },
+  "national_green_tribunal_act_2010__a2010_19__7ad98a6b79.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/faf5334d-24b0-45a4-8d35-cf873671b60e/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/faf5334d-24b0-45a4-8d35-cf873671b60e/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "d4fdb837fe0143ccb85bc99666ba817778ad81a554f51e5dc05292342dc97a98"
+  },
+  "national_highways_act_1956__a1956_48__f56c19666d.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/3d47b42c-92e9-4618-8d2f-f3b37a607646/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/3d47b42c-92e9-4618-8d2f-f3b37a607646/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "6f37525d986b231c3644b4482b729b9e52eccb12c242732c936892fa86a7c2be"
+  },
+  "national_investigation_agency_act_2008__a2008_34__9d3c907104.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/cfd7018b-c2cf-4c41-a55c-7ab67958f751/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/cfd7018b-c2cf-4c41-a55c-7ab67958f751/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "b2879a408fccfb3ea0f14a69f54fdf5561cbebc3274b443a4390a2e801b9af1d"
+  },
+  "national_security_act_1980__a1980_65__fcae92251a.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/be4a19d7-0e51-4cd5-9b9e-8f43bc4b4441/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/be4a19d7-0e51-4cd5-9b9e-8f43bc4b4441/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "89e3acd637d24529ac4d6cf7a60a3a6cdf618044511ebe89623e821eead81031"
+  },
+  "patents_act_1970.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/9e02bd6e-8946-4131-9eec-b1a0dd71cf80/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/9e02bd6e-8946-4131-9eec-b1a0dd71cf80/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "583f2461d79572692d9046e5ac13bb7cff82eedb7863c565da02d9a0893cb8f6",
+    "heading_overrides": {
+      "49:15": "100"
+    }
+  },
+  "prevention_of_corruption_act_1988__a1988_49__2f07000b06.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/54dfd58e-7946-4041-b25d-5e0c85ba9aca/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/54dfd58e-7946-4041-b25d-5e0c85ba9aca/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "7696d19f33678c31a805f8acb05ac115f73229a0c75b0c0ca134dc34f3effca7"
+  },
+  "prevention_of_insults_to_national_honour_act_1971__a1971_69__27fda02193.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/5ce60ff0-4444-49de-b570-0c375906b9fe/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/5ce60ff0-4444-49de-b570-0c375906b9fe/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "343eb87675aea720bc4dabc93fd67e39c411093131b7b4a07b5836536e1b91ee"
+  },
+  "prevention_of_money_laundering_act_2002__a2003_15__2affd7c2ff.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/e5a7b350-4e52-4a8f-bb47-fe0f186223e5/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/e5a7b350-4e52-4a8f-bb47-fe0f186223e5/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "7c346efc01050956cf2014b8967348c26fb6d6c947f6721cd33c6a7b993560ea"
+  },
+  "prohibition_of_benami_property_transactions_act_1988__a1988_45__83b496e979.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/e5f32f55-dee1-4d27-a247-038b83d54dda/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/e5f32f55-dee1-4d27-a247-038b83d54dda/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "a0304317bd4c8742914eb0aa425b72821fc2ba62f310ff60046a96adf8cbe26f"
+  },
+  "prohibition_of_child_marriage_act_2006.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/dd814cf1-9925-4750-961b-41b66d19aa29/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/dd814cf1-9925-4750-961b-41b66d19aa29/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "c2b8495708d337dc7bfde83ad4a2ec4b81d8d1dbabe1954f4fbfbe43bcda57be"
+  },
+  "protection_of_children_from_sexual_offences_act_2012__a2012_32__3aaa3b2560.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/520a6c63-50ce-499d-860a-c2ed2797300a/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/520a6c63-50ce-499d-860a-c2ed2797300a/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "5a173cc87d51624663dceb588d20a468ef49505be4fa131609d5867ac7dab021"
+  },
+  "protection_of_women_from_domestic_violence_act_2005__a2005_43__6b6a8e1c6c.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8aa8ec49-c98c-4e76-91ac-bab44815e835/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/8aa8ec49-c98c-4e76-91ac-bab44815e835/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "bcf17f3ebe2b1e35ff601851578c460a050534d7530193d927298729655dfa5b"
+  },
+  "public_liability_insurance_act_1991__a1991_06__d5df04935b.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4819f68a-11b7-4726-9c7c-2fef39196c66/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/4819f68a-11b7-4726-9c7c-2fef39196c66/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "b663db09539130777d70261470300c9979ca9c822594c4dec5b78a443417e319"
+  },
+  "railways_act_1989__a1989_24__5d8dff8a8d.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/f49989fe-570f-4570-a0a6-964ff9e6cc0e/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/f49989fe-570f-4570-a0a6-964ff9e6cc0e/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "b3c74f34a93322b6bd4e8c27bdd0cf10230176e5038b7ab4890d952305f6cb56"
+  },
+  "real_estate_regulation_and_development_act_2016.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/71c2a162-a610-4f69-afae-1150c8e3ffb7/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/71c2a162-a610-4f69-afae-1150c8e3ffb7/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "128c22b4061a92f4b8da8dc4ec5f6baf232dd173437c41901a01a5e3b01906f2"
+  },
+  "registration_act_1908__a1908_16__e734c39818.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0b9471f4-9b18-47dd-bb76-cccf556db838/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/0b9471f4-9b18-47dd-bb76-cccf556db838/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "736a9560fb7c323874e79d3a4a884f36ca979a30dab73110cdabe2662ae35a22"
+  },
+  "registration_of_births_and_deaths_act_1969__a1969_18__966d50fe79.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/70c17fab-1107-4c0b-ae43-bb9f1577cc80/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/70c17fab-1107-4c0b-ae43-bb9f1577cc80/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "a07e8c53fc88e3ecc441b57c543dda2f52630f532cc79de21b4855487463e849"
+  },
+  "representation_of_the_people_act_1951__a1951_43__b4a5b79580.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/00e2aca5-8a4f-49c4-9f9e-5f2ca4c2ce4c/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/00e2aca5-8a4f-49c4-9f9e-5f2ca4c2ce4c/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "6bbe6a80c0240c7126a420b27486cc15e31c24d314c2ab31720392b5f1d4805a"
+  },
+  "right_of_children_to_free_and_compulsory_education_act_2009__a2009_35__04d1af2adb.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/1698afc1-10ba-4a24-91c1-e20c01ce9237/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/1698afc1-10ba-4a24-91c1-e20c01ce9237/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "065b7e979bd5d8ba269b84024deaed8b6b4eceac24da3f61b68097e2f62281a5"
+  },
+  "right_to_fair_compensation_and_transparency_in_land_acquisition_rehabilitation_and_resettlement_act_2013__a2013_30__ea8b20d014.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/ae735011-ee30-4e36-bc1c-aef0da4b23a1/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/ae735011-ee30-4e36-bc1c-aef0da4b23a1/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "4ed77432b6ad614f338d25cfcfa9f63e7b321adb65029ec4cc24c0b60568b052",
+    "heading_overrides": {
+      "34:15": "48"
+    }
+  },
+  "right_to_information_act_2005__a2005_22__b10ae339bb.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/78f68a27-8902-4081-8d53-a3932264ca52/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/78f68a27-8902-4081-8d53-a3932264ca52/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "c1ef189ec4f34d4f346886d6c2fc4a6e8aec2da0eedcfeff9c10401ec9cfb2f5",
+    "heading_overrides": {
+      "13:7": "13"
+    }
+  },
+  "sexual_harassment_of_women_at_workplace_prevention_prohibition_and_redressal_act_2013__a2013_14__0241bba353.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/2a5ab29a-5f3e-4893-803e-a29aba53f640/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/2a5ab29a-5f3e-4893-803e-a29aba53f640/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "e212dcd55dbb418f0a3ae0a12f3203e67d5466da1238d18a3cb4317971afa9e2",
+    "contents_exclusions": [
+      "1993"
+    ],
+    "contents_exclusion_evidence": {
+      "1993": "Year in contents continuation, not independent provision."
+    }
+  },
+  "special_marriage_act_1954__a1954_43__2cc5145dc0.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/ec3f21c1-cdda-4c2f-a290-f877dab8b380/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/ec3f21c1-cdda-4c2f-a290-f877dab8b380/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "2c8b872a83e150d8bf56a830d0a8bb3529c6d7e07e69945dd3921566b19108c5"
+  },
+  "trade_marks_act_1999__a1999_47__9e32c0848d.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7648d2d2-4e14-40dc-80d0-db8f99716fd5/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/7648d2d2-4e14-40dc-80d0-db8f99716fd5/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "3ee682af4ec4701a00aa27842e0add2321a6aed75808aa1c5ca33591e85d4986"
+  },
+  "transfer_of_property_act_1882__a1882_04__1a89a7c62a.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/df9f8770-4efe-4cf9-85ba-1ea884649679/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/df9f8770-4efe-4cf9-85ba-1ea884649679/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "28f73f2e4ab32913b7bd2c1d46fba41f4dd86ba845502823cc47d77cace3b623",
+    "heading_overrides": {
+      "14:44": "33"
+    }
+  },
+  "unlawful_activities_prevention_act_1967__a1967_37__8ee59b6113.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/cbc4c140-079e-42c6-bfe6-04ce8feb1d4c/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/cbc4c140-079e-42c6-bfe6-04ce8feb1d4c/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "aaa7f3bc761ec6254d2571717cc13a4b045fa002edcd4f3ce59017b2fbe8e40c"
+  },
+  "water_prevention_and_control_of_pollution_act_1974__a1974_06__9c8cfb75a5.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/185a9d3a-b38a-443f-8a76-8b1e8cf0f78b/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/185a9d3a-b38a-443f-8a76-8b1e8cf0f78b/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "ebe14e7e1f4a4f1ef29ec41e521f8df053c752be56d168dcd26c286503d87c4c",
+    "heading_overrides": {
+      "23:27": "41",
+      "5:30": "3",
+      "9:36": "13",
+      "20:38": "31"
+    }
+  },
+  "wild_life_protection_act_1972__a1972_53__fcfde6a999.pdf": {
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/028cf190-8c70-42d0-baf0-d15be4ba14e7/content",
+    "source_urls": [
+      "https://indiacode.gov.in/server/api/core/bitstreams/028cf190-8c70-42d0-baf0-d15be4ba14e7/content"
+    ],
+    "source_link_evidence": "sha256_match_downloader_manifest",
+    "source_sha256": "28f00628c1a68b1e8ad72555a89ac2d616afff230739b340dc08b9036d286341",
+    "body_start_page": 8
+  }
+}

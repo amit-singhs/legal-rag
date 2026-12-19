@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+output/
+.env
+*.pdf
+.DS_Store
+
+mesh_peers.json
+
+releases/
